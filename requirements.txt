@@ -1,0 +1,18 @@
+# Core
+numpy
+opencv-python
+Pillow
+
+# Deep Learning
+torch
+torchvision
+
+# YOLO
+ultralytics
+
+# Face recognition
+facenet-pytorch
+
+# Utils
+scipy
+tqdm

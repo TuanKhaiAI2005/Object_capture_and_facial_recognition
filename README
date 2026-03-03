@@ -1,0 +1,8 @@
+This project uses your own images as data. You can provide your own images and create embeddings using the file
+create_embedding.py
+then put the created embeddings into the file
+app.py to use them.
+You will get object capture and facial recognition.
+You can use this software to build security apps, receive notifications, and send messages.
+In combination with IoT, etc.
+Have fun!
